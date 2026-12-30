@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "@example-apps/expo-gregorian-chant",
+      "name": "gregorian-chant",
       "dependencies": {
         "@vagdur/exsurge": "1.29.4",
         "expo": "~57.0.20",

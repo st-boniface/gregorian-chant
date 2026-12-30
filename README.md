@@ -2,6 +2,8 @@
 
 A local-first Gregorian chant library and practice application.
 
+![Gregorian Chant in the browser](docs/preview.jpg)
+
 ## First slice
 
 - searchable chant catalog with liturgical metadata
@@ -34,4 +36,12 @@ Rendering failure is non-destructive. The canonical GABC stays visible in the re
 3. Capture phrase timings against that recording and enable slow playback + phrase loops.
 4. Only then add pitch-following/sing-along analysis through audio-analysis.
 
-A later native Swift/Kotlin client can consume the same catalog/domain contracts. The Expo app is deliberately a dogfooding/product surface, not the authority for chant or signal-processing semantics.
+A later native Swift/Kotlin client can consume the same catalog/domain contracts. The Expo app is deliberately a product surface, not the authority for chant or signal-processing semantics.
+
+## Development
+
+```sh
+bun install
+bun run start   # Expo development server
+bun run verify  # tests, type check and web build
+```
