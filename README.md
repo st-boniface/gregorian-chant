@@ -45,3 +45,9 @@ bun install
 bun run start   # Expo development server
 bun run verify  # tests, type check and web build
 ```
+
+## License
+
+[MIT](LICENSE)
+
+The chant scores are not covered by it. They come from [GregoBase](https://gregobase.net/about), which places its transcriptions in the public domain (CC0).
